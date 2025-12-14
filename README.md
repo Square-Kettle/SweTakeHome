@@ -7,7 +7,7 @@ Welcome! This repository contains a snapshot of an old version of our production
 ## What This Is
 
 A Python-based backtesting framework for trading strategies using real market data. It uses:
-- **NautilusTrader** for backtesting engine
+- **NautilusTrader** for backtesting engine https://nautilustrader.io/docs/
 - **Databento** data format (pre-cached sample included)
 - **Real ES futures data** from December 2023
 
@@ -22,10 +22,9 @@ A Python-based backtesting framework for trading strategies using real market da
 ```bash
 # Create virtual environment
 python -m venv .venv
-source .venv/Scripts/activate  # Windows Git Bash
+source .venv/Scripts/activate
 
 # Install dependencies
-pip install -r requirements.txt
 pip install -e .
 
 # Install Jupyter (for running the quickstart)
@@ -49,10 +48,9 @@ We want to see how you approach working with an unfamiliar codebase and handle a
 These are explicitly suggested areas to explore:
 
 1. **Testing:** Add unit tests (current coverage is minimal)
-2. **Documentation:** Improve docstrings and code comments
-3. **Type Hints:** Add missing type annotations
-4. **Code Organization:** Refactor for better structure
-5. **Error Handling:** Add validation and better error messages
+2. **Documentation**: Improve docstrings add more examples [here](examples/)
+3. **Code Organization:** Refactor for better structure
+4. **Visualization:** Doesn't stream backtest result as backtest is running
 
 ### Hidden Issues (Discovery Required)
 
@@ -88,7 +86,8 @@ Use Python 3.11 or 3.12 only. Check with: `python --version`
 The sample data should be in `sample_data/`. If missing, check that git cloned properly.
 
 ### "DATABENTO_API_KEY not found" error
-You shouldn't hit this if using the quickstart notebook as-is.
+This is expected because you the assessment doesn't require fetching new data.
+If you run into this error, simply avoid using databento to fetch data by using the provided data in `sample_data/`.
 
 If you're experimenting with data fetching:
 - The assessment doesn't require fetching new data
@@ -108,6 +107,6 @@ Make sure you:
 
 ## Questions?
 
-If you encounter issues with the assessment setup (not the intentional bugs!), reach out to your contact.
+If you encounter issues with the assessment setup (not the intentional bugs!), reach out to your contact `andrew.yin@squarekettle.com`.
 
 Good luck! 🚀
