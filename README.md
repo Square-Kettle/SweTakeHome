@@ -1,0 +1,113 @@
+# Backtester Take-Home Assessment
+
+Welcome! This repository contains a snapshot of an old version of our production backtesting system.
+
+**Important:** Some parts have been intentionally modified to include flaws and issues for you to discover and address. This is not production-ready code - it's a realistic test environment.
+
+## What This Is
+
+A Python-based backtesting framework for trading strategies using real market data. It uses:
+- **NautilusTrader** for backtesting engine
+- **Databento** data format (pre-cached sample included)
+- **Real ES futures data** from December 2023
+
+## Quick Start (5 minutes)
+
+### Requirements
+- Python 3.11 or 3.12 only
+- No API keys needed (sample data included)
+
+### Installation
+
+```bash
+# Create virtual environment
+python -m venv .venv
+source .venv/Scripts/activate  # Windows Git Bash
+
+# Install dependencies
+pip install -r requirements.txt
+pip install -e .
+
+# Install Jupyter (for running the quickstart)
+pip install jupyterlab
+```
+
+### Run the Quickstart
+
+```bash
+jupyter lab examples/example-01-importing-data-and-using-the-backtester/quickstart.ipynb
+```
+
+Run all cells sequentially. The notebook uses pre-cached data in `sample_data/` - no fetching required.
+
+## Your Task
+
+We want to see how you approach working with an unfamiliar codebase and handle ambiguous requirements - just like real work.
+
+### Suggested Starting Points (Obvious Improvements)
+
+These are explicitly suggested areas to explore:
+
+1. **Testing:** Add unit tests (current coverage is minimal)
+2. **Documentation:** Improve docstrings and code comments
+3. **Type Hints:** Add missing type annotations
+4. **Code Organization:** Refactor for better structure
+5. **Error Handling:** Add validation and better error messages
+
+### Hidden Issues (Discovery Required)
+
+Some things are intentionally broken or suboptimal, but not obviously so:
+- Play with the backtester and observe its behavior
+- Run backtests with different parameters
+- Look at the output data and visualizations
+- Some bugs may only appear in specific scenarios
+
+**This is intentional** - part of the assessment is discovering issues on your own.
+
+## Time Expectation
+
+- **Recommended:** 2-4 hours
+- **Focus:** Quality over quantity
+- **Document:** Your thought process (commits, comments, notes)
+
+## Evaluation Criteria
+
+We're looking for:
+1. **Code Quality:** Clean, readable, well-tested code
+2. **Problem Solving:** How you identify and fix issues
+3. **Handling Ambiguity:** Working without complete specifications
+4. **Communication:** Clear commits, comments, documentation
+5. **Judgment:** Prioritization and decision-making
+
+## Troubleshooting
+
+### "Python version not supported"
+Use Python 3.11 or 3.12 only. Check with: `python --version`
+
+### "No data found" or "Catalog empty"
+The sample data should be in `sample_data/`. If missing, check that git cloned properly.
+
+### "DATABENTO_API_KEY not found" error
+You shouldn't hit this if using the quickstart notebook as-is.
+
+If you're experimenting with data fetching:
+- The assessment doesn't require fetching new data
+- Set the environment variable if you have your own key:
+  ```bash
+  export DATABENTO_API_KEY="your-key"
+  ```
+
+### Jupyter not found
+Install in your virtual environment: `pip install jupyterlab`
+
+### Import errors
+Make sure you:
+1. Activated your virtual environment
+2. Ran `pip install -r requirements.txt`
+3. Ran `pip install -e .`
+
+## Questions?
+
+If you encounter issues with the assessment setup (not the intentional bugs!), reach out to your contact.
+
+Good luck! 🚀
